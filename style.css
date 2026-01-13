@@ -1,0 +1,182 @@
+@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+    background-color: #f4f4f4;
+}
+
+
+header{
+    color: #fff;    
+    padding-top: 8%;
+    padding-bottom: 8%; 
+    position: relative;
+    text-align: left;
+    /* padding-left: 30%; */
+}
+
+header nav ul li{
+    display: inline-block;
+    /*left: 500px;*/
+    position: relative;
+    padding-right: 15px;
+}
+
+
+body{
+    /* height:700px; */
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #000000;
+    font-weight: 2;
+    font-size: 1em;
+    position: relative;
+    text-align: left;
+    justify-content: left;
+    padding-left: 31%;
+    padding-right: 29%;
+    background-color: #f4f4f4;
+
+    }
+
+
+.event-1{
+    /* padding-left: px; */
+    margin-left: 0px; 
+    display: block;
+    padding-right: 300px;
+    
+}
+
+.event-2{
+    /* padding-left: px; */
+    margin-left: 0px; 
+    display: block;
+    padding-right: 305px;
+}
+
+.event-3{
+    /* padding-left: px; */
+    margin-left: 0px; 
+    display: block;
+    padding-right: 270px;
+    
+}
+
+
+.event-4{
+    /* padding-left: px; */
+    margin-left: 0px; 
+    display: block;
+    padding-right: 274px;    
+}
+
+.event-5{
+    /* padding-left: px; */
+    margin-left: 0px; 
+    display: block;
+    padding-right: 182px;
+    
+}
+
+
+
+
+a {
+    color: rgba(0, 0, 0, 0.726);
+    text-decoration: none;  
+}
+
+section{
+    /* left: 500px; */
+    position: relative;
+}
+
+.ThoughtList{
+    list-style-type: none;
+}
+
+
+
+.ThoughtList a{
+    color: black;
+    text-align: left;
+    align-items: left;
+    display: flex;
+    justify-content: space-between; 
+    width: 80%;
+} 
+
+.dates {
+    color: #0909098f;
+}
+
+.PressLinks a{
+    padding-right: 10px;
+    text-decoration: underline;
+}
+
+footer a{
+    align-items: 400px;
+    padding-top: 30px;
+    padding-right: 10px;;
+}
+
+.linkedinlogo {
+    background-image: url("Images/download.png");
+    background-size: 30px;
+    padding-top:10px;
+    display: inline-block;
+    width: 30px;
+    background-repeat: no-repeat;
+    padding-right: 20px;
+    text-indent: -999999px;
+}
+
+
+.gitlogo {
+    background-image: url("Images/Gitlogo.jpg");
+    background-size: 30px;
+    padding-top:10px;
+    display: inline-block;
+    width: 30px;
+    background-repeat: no-repeat;
+    padding-right: 30px;
+    text-indent: -999999px;
+}
+
+.Xlogo {
+    background-image: url("Images/Xlogo.png");
+    background-size: 30px;
+    padding-top:10px;
+    display: inline-block;
+    width: 30px;
+    background-repeat: no-repeat;
+    padding-right: 30px;
+    text-indent: -999999px;
+}
+
+.airchatlogo {
+    background-image: url("Images/airchatlogo.jpg");
+    background-size: 30px;
+    padding-top:10px;
+    display: inline-block;
+    width: 30px;
+    background-repeat: no-repeat;
+    padding-right: 30px;
+    text-indent: -999999px;
+}
+
+.Thoughtthoughlist a{
+    color: black;
+    text-decoration: none;    
+}
+
+.checked {
+    color: orange;
+  }
+
+
